@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Մեր Սիրո Պատմությունը</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Մեր Սիրո Պատմությունը</h1>
+        <p>Երկու սիրտ, մեկ կյանք &bull; Միշտ միասին</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <div class="photo-frame">
+                <img src="main.jpg" alt="Մեր նկարը">
+            </div>
+            <h2>Ինչպես սկսվեց ամեն ինչ</h2>
+            <div class="heart-divider">&hearts;</div>
+            <p>Այստեղ կարող եք գրել ձեր ծանոթության և սիրո պատմությունը, ձեր զգացմունքների, երջանիկ օրերի ու այն մասին, թե որքան եք սիրում ու գնահատում միմյանց։</p>
+            <button id="loveBtn" class="love-btn">Ուղարկել սեր &hearts;</button>
+        </div>
+
+        <div class="card">
+            <h2>Մեր երջանիկ պահերը</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="1.jpg" alt="Մեր պահը 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="2.jpg" alt="Մեր պահը 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="3.jpg" alt="Մեր պահը 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="4.jpg" alt="Մեր պահը 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="5.jpg" alt="Մեր պահը 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="6.jpg" alt="Մեր պահը 6">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img id="lightboxImg" src="" alt="Մեծացված նկար">
+    </div>
+
+    <footer>
+        <p>Սիրով՝ քո կեսից &hearts; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

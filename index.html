@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Շնորհավոր Նոր Տարի, Իմ Սեր</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ձյան տեղման անիմացիայի շերտ -->
+    <canvas id="snowCanvas"></canvas>
+
+    <header>
+        <h1>Շնորհավոր Նոր Տարի, Իմ Սեր ❄</h1>
+        <p>Երկու սիրտ, մեկ կյանք &bull; Միշտ միասին 2027-ին և հավերժ</p>
+        
+        <!-- Ամանորյա հետհաշվարկ -->
+        <div id="countdown" class="countdown">
+            <div class="time-box"><span id="days">00</span><small>Օր</small></div>
+            <div class="time-box"><span id="hours">00</span><small>Ժամ</small></div>
+            <div class="time-box"><span id="minutes">00</span><small>Րոպե</small></div>
+            <div class="time-box"><span id="seconds">00</span><small>Վրկ</small></div>
+        </div>
+    </header>
+
+    <main>
+        <div class="card">
+            <div class="photo-frame">
+                <img src="16.jfif" alt="Մեր նկարը">
+            </div>
+            <h2>Իմ Ամանորյա Անակնկալը Քեզ Իմ Սեր</h2>
+            <div class="heart-divider">❄ &hearts; ❄</div>
+            <p>Սիրելիս շնորհակալ եմ Աստծուց որ մենք հանդիպեցինք ու մեր ընտանիքն ենք փորձում ստեղծենք անկեղծ ասած չգիտեմ թե ոնց կարողացար իմ սիրտը ջերմացնես ու ես նորից սկսեցի հավատալ սիրուն երջանկությանը ես քո կողքին ու քո գրկում կարողացա զգալ թե ինչ ա կանացի երջանկությունը անկեղծ ասած ես չհասկացա թե ոնց ես քեզ սիրեցի ու դարձար շատ կարևոր իմ կյանքում ես քո կողքին ինձ երջանիկ եմ զգում ու նույն ել ցանկանում եմ որ դու ել լինես երջանիկ իմ կողքին ու երբեք չմտածես թե ես քեզանից կհրաժարվեմ թող այս Նոր տարին լինի մեր երջանիկ կյանքի սկիզբը ու թող Աստծո կամքով մենք ծնողներ դառնանք</p>
+            <button id="loveBtn" class="love-btn">Ուղարկել սեր և տոնական տրամադրություն &hearts;</button>
+        </div>
+
+        <div class="card">
+            <h2>Մեր երջանիկ պահերը</h2>
+            <div class="gallery">
+                <div class="gallery-item"><img src="1.jpg" alt="Մեր պահը 1"></div>
+                <div class="gallery-item"><img src="2.jpg" alt="Մեր պահը 2"></div>
+                <div class="gallery-item"><img src="3.jpg" alt="Մեր պահը 3"></div>
+                <div class="gallery-item"><img src="4.jpg" alt="Մեր պահը 4"></div>
+                <div class="gallery-item"><img src="5.jpg" alt="Մեր պահը 5"></div>
+                <div class="gallery-item"><img src="6.jpg" alt="Մեր պահը 6"></div>
+                <div class="gallery-item"><img src="7.jfif" alt="Մեր պահը 7"></div>
+                <div class="gallery-item"><img src="8.jpg" alt="Մեր պահը 8"></div>
+                <div class="gallery-item"><img src="9.jpg" alt="Մեր պահը 9"></div>
+                <div class="gallery-item"><img src="10.jfif" alt="Մեր պահը 10"></div>
+                <div class="gallery-item"><img src="11.jfif" alt="Մեր պահը 11"></div>
+                <div class="gallery-item"><img src="12.jpg" alt="Մեր պահը 12"></div>
+                <div class="gallery-item"><img src="13.jfif" alt="Մեր պահը 13"></div>
+                <div class="gallery-item"><img src="14.jfif" alt="Մեր պահը 14"></div>
+                <div class="gallery-item"><img src="15.jfif" alt="Մեր պահը 15"></div>
+                <div class="gallery-item"><img src="17.jfif" alt="Մեր պահը 17"></div>
+            </div>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img id="lightboxImg" src="" alt="Մեծացված նկար">
+    </div>
+
+    <!-- Երաժշտության նվագարկիչ և կոճակ -->
+    <audio id="bgMusic" loop>
+        <source src="Gevorg_Sirekanyan_-_Qo_Anunov_(www.mexedi.am).mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-btn" title="Երաժշտություն">🎵</button>
+
+    <footer>
+        <p>Սիրով՝ քո կեսից &hearts; Սիրում եմ քեզ խենթի պես դու իմ կյանքիս սերն ես Շնորհավոր 2027</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
